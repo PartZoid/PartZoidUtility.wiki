@@ -7,7 +7,7 @@ Recommended IDE: Visual Studio Code
 
 ## Sample Reference Theme
 This is the sample theme that you'll be creating for this tutorial. You can use it as a reference:
-[Sample.zip](https://github.com/user-attachments/files/15893106/Sample.zip)
+[Link to sample here]
 
 ## Order of Execution
 This is the order of execution flow chart to help you wrap your head around how the theme interacts with PartZoid Utility:
