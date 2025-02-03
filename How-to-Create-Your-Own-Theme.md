@@ -5,7 +5,7 @@
 OS: Windows 11
 Recommended IDE: Visual Studio Code
 
-## Sample Reference Theme
+## Sample Reference
 This is the sample theme that you'll be creating for this tutorial. You can use it as a reference:
 [Link to sample here]
 
